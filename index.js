@@ -40,3 +40,5 @@ function checkScore(score) {
     console.log("Invalid score");
   }
 }
+
+
